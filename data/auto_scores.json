@@ -4,13 +4,13 @@
     "signal": "Tankers (FRO/STNG/DHT) moy vs MA20 : +7.0%",
     "reasoning": "FRO: +9.8% | STNG: +3.2% | DHT: +7.9%",
     "source": "yFinance",
-    "updated_at": "2026-12-25T10:06:36.796838"
+    "updated_at": "2026-12-25T17:33:52.234768"
   },
   "E09": {
     "status": 0,
     "signal": "Brent 90.8$/bbl vs MA30 91.3$ → -0.6%",
     "reasoning": "Déviation de -0.6% par rapport à la moyenne 30j. Seuils : Veille +8%, Alerte +15%, Déclenché +25%.",
     "source": "yFinance",
-    "updated_at": "2026-12-25T10:06:36.796838"
+    "updated_at": "2026-12-25T17:33:52.234768"
   }
 }
